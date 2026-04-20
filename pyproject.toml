@@ -8,8 +8,3 @@ requires-python = ">=3.9"
 
 [project.urls]
 Repository = "https://github.com/BarleyFarmer/ComfyUI-PromptSegmentSelector"
-
-[tool.comfy]
-PublisherId = "<YOUR_PUBLISHER_ID>"
-DisplayName = "Prompt Segment Selector"
-Icon = ""
