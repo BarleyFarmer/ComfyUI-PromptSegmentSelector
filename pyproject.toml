@@ -7,7 +7,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 
 [project.urls]
-Repository = "https://github.com/<YOUR_GITHUB_USERNAME>/ComfyUI-PromptSegmentSelector"
+Repository = "https://github.com/BarleyFarmer/ComfyUI-PromptSegmentSelector"
 
 [tool.comfy]
 PublisherId = "<YOUR_PUBLISHER_ID>"

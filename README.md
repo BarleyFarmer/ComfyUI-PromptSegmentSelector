@@ -8,7 +8,7 @@ Clone into your ComfyUI `custom_nodes` directory:
 
 ```
 cd ComfyUI/custom_nodes
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/ComfyUI-PromptSegmentSelector
+git clone https://github.com/BarleyFarmer/ComfyUI-PromptSegmentSelector
 ```
 
 Restart ComfyUI. No dependencies beyond the Python stdlib.
