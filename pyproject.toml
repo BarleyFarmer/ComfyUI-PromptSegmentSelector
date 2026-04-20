@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-promptsegmentselector"
+description = "Split a multiline prompt into up to 12 numbered STRING outputs using a user-defined delimiter. Useful for multi-segment video workflows."
+version = "1.0.0"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.urls]
+Repository = "https://github.com/<YOUR_GITHUB_USERNAME>/ComfyUI-PromptSegmentSelector"
+
+[tool.comfy]
+PublisherId = "<YOUR_PUBLISHER_ID>"
+DisplayName = "Prompt Segment Selector"
+Icon = ""
